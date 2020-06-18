@@ -1,4 +1,4 @@
-## Hardware 
+
 The VE.Direct2MQTT is using a ESP32 board. The ESP32 has builtin WiFi and enough computing power and memory to handle the data transfer to a MQTT broker.
 
 This is my setup (screenshot from Fritzing)
